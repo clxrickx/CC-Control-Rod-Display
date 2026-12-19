@@ -5,6 +5,10 @@ local monitor = peripheral.find("monitor")
 local width, height = monitor.getSize() -- {w, h}
 local oldTerm = term.redirect(monitor)
 
+function getControlRodStatus()
+    -- placeholder function 
+end
+
 -- ux
 monitor.setBackgroundColor(colors.black)
 monitor.clear()
