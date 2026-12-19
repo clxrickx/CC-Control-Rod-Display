@@ -11,7 +11,7 @@ local color = colors.white -- init guard/default color for diengaged
 
 
 function getControlRodStatus(side)
-    if relay.getOutput(side) then
+    if relay.getInput(side) then
         color = colors.white -- clutch disengaged
     else
         color = colors.yellow -- clutch engaged
