@@ -6,6 +6,9 @@ local width, height = monitor.getSize()
 local oldTerm = term.redirect(monitor)
 
 -- ux
+monitor.setBackgroundColor(colors.black)
+monitor.clear()
+
 monitor.setCursorPos(1, 1)
-paintutils.drawFilledBox(15, 20, 20, 15, colors.red)
+paintutils.drawFilledBox(width/2 - 10, height/2 - 5, width/2 + 10, height/2 + 5, colors.red)
 term.redirect(oldTerm)
