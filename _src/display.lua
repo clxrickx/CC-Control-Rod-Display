@@ -13,9 +13,9 @@ local color = colors.white -- init guard/default color for diengaged
 
 function getControlRodStatus(side)
     if relay.getInput(side) then
-        color = colors.white -- clutch disengaged
+        color = colors.white -- clutch on/not selected(create clutch turns on w/ redstone input)
     else
-        color = colors.yellow -- clutch engaged
+        color = colors.yellow -- clutch off/selected
     end
 end
 
