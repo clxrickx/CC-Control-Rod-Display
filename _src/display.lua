@@ -24,5 +24,10 @@ monitor.clear()
 
 monitor.setCursorPos(1, 1)
 paintutils.drawFilledBox(width/2 - 10, height/2 - 5, width/2 + 10, height/2 + 5, getControlRodStatus("back")) -- sets color dependent on back input of relay
+paintutils.drawFilledBox(width/2 - 10, height/2 - 5, width/2 - 5, height/2 + 5, getControlRodStatus("back"))
+paintutils.drawFilledBox(width/2 + 5, height/2 - 5, width/2 + 10, height/2 + 5, getControlRodStatus("back"))
+-- paintutils.drawFilledBox(width/2 - 10, height/2 - 5, width/2 + 10, height/2 + 5, getControlRodStatus("back"))
+-- paintutils.drawFilledBox(width/2 - 10, height/2 - 5, width/2 + 10, height/2 + 5, getControlRodStatus("back"))
+-- paintutils.drawFilledBox(width/2 -10, height/2 - 5, width/2 + 10, height/2 + 5, getControlRodStatus("back"))
 
 term.redirect(oldTerm)
