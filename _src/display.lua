@@ -5,8 +5,14 @@ local monitor = peripheral.find("monitor")
 local width, height = monitor.getSize() -- {w, h}
 local oldTerm = term.redirect(monitor)
 
+local relay = peripheral.find("redstone_relay") --redstone relay showing clutch engagement
+
 function getControlRodStatus()
-    -- placeholder function 
+    if relay.getOutput("back") then
+        return true
+    else
+        return false
+    end
 end
 
 -- ux
